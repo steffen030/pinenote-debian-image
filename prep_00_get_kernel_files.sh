@@ -7,6 +7,6 @@ cd overlays/kernel/
 rm *.deb
 
 # 6.3.10_v1
-wget https://github.com/m-weigand/linux/releases/download/v20230802/linux-image-6.3.10-pinenote-202308011945-ge6603de5834c_6.3.10-ge6603de5834c-1_arm64_no_compression.deb
-wget https://github.com/m-weigand/linux/releases/download/v20230802/linux-headers-6.3.10-pinenote-202308011945-ge6603de5834c_6.3.10-ge6603de5834c-1_arm64.deb
+wget https://github.com/m-weigand/linux/releases/download/v20240510/linux-image-6.6.30-pinenote-202405101946-g6bf9085fb0a7_6.6.30-g6bf9085fb0a7-1_arm64_no_compression.deb
+wget https://github.com/m-weigand/linux/releases/download/v20240510/linux-headers-6.6.30-pinenote-202405101946-g6bf9085fb0a7_6.6.30-g6bf9085fb0a7-1_arm64.deb
 cd ../../

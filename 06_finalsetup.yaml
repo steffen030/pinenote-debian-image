@@ -60,6 +60,11 @@ actions:
     destination: /etc/udev/rules.d
 
   - action: overlay
+    description: Configuration for libinput palm rejection
+    source: overlays/libinput/
+    destination: /etc/libinput/
+
+  - action: overlay
     description: Configuration for systemd
     source: overlays/systemd/
     destination: /etc/
